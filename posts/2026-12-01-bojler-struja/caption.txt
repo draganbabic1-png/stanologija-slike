@@ -1,0 +1,27 @@
+Koliko košta jedan pun bojler struje u Srbiji? Za 80 litara od hladne vode do 60 °C treba 4,65 kWh: oko 55 dinara danju u zelenoj zoni, a samo 19 dinara noću. 🚿
+
+Račun je prost: da bi se 1 litar vode zagrejao za 1 °C treba 1,163 Wh. Bojler ne troši vodu, troši stepene.
+
+Jedan pun bojler (80 l, 10 → 60 °C, Obračun STANOLOGIJA):
+• zelena zona, jednotarifno: 55 din
+• plava zona: 81 din
+• dvotarifno, dnevna (VT): 63 din
+• dvotarifno, noćna (NT): 19 din
+
+Jedan pun bojler dnevno = oko 140 kWh mesečno, 40% zelene zone. To je 1.660 din danju ili 579 din noću.
+
+Tri podešavanja koja menjaju račun:
+1) Termostat: 75 °C umesto 60 °C = oko 30% više struje, i više kamenca. Preporuka je 55–60 °C, a ne niže od toga, jer SZO savetuje bar 60 °C u rezervoaru zbog legionele.
+2) Noćna tarifa: 4,15 umesto 13,45 din/kWh, 3,2× jeftinije. Treba dvotarifno brojilo i tajmer. NT: Beograd 00–08, Vojvodina 23–07, centralna Srbija 22–06.
+3) Gasiti ili ne: ako si sam ili van kuće ceo dan, pali po potrebi; veća porodica sa jednim bojlerom za kuhinju i kupatilo može da ga drži upaljenog.
+
+Zašto zimi raste: voda iz cevi je hladnija (primer: 10 °C umesto 20 °C), pa isti pun bojler traži 25% više struje.
+
+📩 Pošalji ovo cimeru (ili roditeljima) koji drže bojler na 75 °C i greju ga danju.
+Prati @stanologija · sutra: zašto se znoje prozori.
+
+Napomene: Obračun STANOLOGIJA = litri × razlika temperature × 1,163 Wh, bez toplotnih gubitaka bojlera. Temperature vode iz cevi su pretpostavka za primer. Cene po kWh sa naknadama, akcizom i PDV-om.
+
+Izvori: EPS cenovnik garantovanog snabdevanja domaćinstava, važi od 1.10.2025 (preko BlokVolt, tarife EPS, ažurirano 1.12.2026); SD/Energija Balkana (22.11.2026) da se poskupljenje ne očekuje do kraja grejne sezone; Ministarstvo rudarstva i energetike i stručnjaci (Novosti, 30.8.2022); N1 (20.9.2022); SZO, Legionella and the prevention of legionellosis (2007); termini NT: Espreso/Mondo (30.9.2026).
+
+#stanologija #struja #bojler #eps #ustedastruje
