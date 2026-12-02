@@ -1,0 +1,23 @@
+Znoje ti se prozori svako jutro? Kondenzacija na prozoru nije kvar stolarije: to je vlaga iz tvog stana koja se pretvara u kapi na hladnom staklu.
+
+Kako to izgleda u brojkama (soba 20 °C):
+💧 Tačka rose: pri vlažnosti 50% kapi se javljaju na 9,3 °C, pri 60% već na 12,0 °C.
+🧺 Stan dnevno ispusti oko 12,5 l vode. Najviše veš koji se suši u stanu: oko 5,1 l.
+🪟 Napolju 0 °C: jednostruko staklo ima oko 4,4 °C, staro dvostruko oko 12,2 °C, nov prozor (U 1,5) oko 16,1 °C.
+📉 Zato staro dvostruko staklo kaplje već iznad ~61% vlage na 0 °C i ~53% na −5 °C. Nov prozor izdrži do ~78% i ~74%.
+⬇️ Kapi kreću od dna i ivica stakla: tamo je najhladnije.
+
+Šta pomaže:
+✅ Provetri širom otvorenim prozorom 3–4 puta dnevno: 5 min ispod 0 °C, 10 min na 0–10 °C, 15 min iznad 10 °C.
+✅ Poklopac na šerpu, aspirator i još ~20 min posle kuvanja.
+✅ Veš ne na radijator. Ako mora u stan: kupatilo, zatvorena vrata, odškrinut prozor.
+✅ Preporučena vlažnost u stanu: 40–60%.
+✅ Menjaš prozore? Pravilnik o EE zgrada dozvoljava najviše U = 1,50 W/m²K. Traži taj broj u ponudi.
+
+👉 Pošalji ovo cimeru ili ukućanu koji suši veš na radijatoru i drži prozor zatvoren. Sutra: koliko danas vredi tvoj stan.
+
+Obračun STANOLOGIJA: tačka rose po Magnus formuli (55% = 10,7 °C, isto kao tabela 3.3.1.1 Pravilnika); temperatura stakla = 20 − U × 0,13 × (20 − spoljna temp.), za sredinu stakla, bez rama i ivica. Vrednosti U za staro staklo su približne.
+
+Izvori: Pravilnik o energetskoj efikasnosti zgrada (Sl. glasnik RS 61/2011), tab. 3.3.1.1 i 3.4.1.3; East Devon District Council (UK), tabela vlage po aktivnosti (pinte, preračun 0,568 l); Engineering ToolBox (U vrednosti stakla); NRC Canada, Canadian Building Digest 4 (1960); BRANZ (2026); Dnevnik.hr / Fenster + Fassade (provetravanje); Hinckley & Bosworth Council (2026).
+
+#stanologija #vlaga #prozori #grejanje #stan
