@@ -1,0 +1,23 @@
+Koliko danas vredi tvoj stan? RGZ je 1. decembra objavio indeks cena stanova za 3. kvartal 2026, a uz njega i formulu da to izračunaš sam.
+
+📐 Formula RGZ:
+cena kupovine × indeks danas ÷ indeks iz perioda kupovine
+
+📌 Šta kažu novi podaci:
+• RGZ indeks za Srbiju: 203,96 (početak 2019. = 100). Po proseku, kvadrat je duplo skuplji nego 2019.
+• Primer RGZ: novogradnja u Beogradu kupljena u 3. kv. 2020. za 150.000 € danas vredi 237.258 € (+87.258 €, oko 58%). Indeks tada 116,62, danas 184,46.
+• Za godinu dana: +4,83%. Postojeći stanovi +5,49%, novi +3,55%. Stari stanovi rastu brže od novih.
+• Najbrži rast: južna i istočna Srbija +5,63%. Beograd +5,04%, Vojvodina +4,54%, Šumadija i zapadna Srbija +4,26%.
+• Prodato 12.137 stanova (+3,2%) za oko 1,3 mlrd € (+18,2%). 36% ugovora za stanove uz kredit. Najskuplji kvadrat: oko 10.850 € (Savski venac).
+
+⚠️ Indeks je prosek iz overenih ugovora, ne procena tvog konkretnog stana. Sprat, stanje i ulica menjaju cenu. Rast vrednosti nije zarada dok ne prodaš, jer je poskupeo i sledeći stan (mišljenje STANOLOGIJA).
+
+Obračun STANOLOGIJA: 203,96 ÷ 100 = 2,04 (prosek za Srbiju); 150.000 × 184,46 ÷ 116,62 = 237.258 €.
+
+📤 Pošalji ovo roditeljima ili komšiji koji su kupili stan pre 2020. i misle da „ništa ne vredi”. Neka izračunaju.
+
+Prati @stanologija · sutra: kuriozitet iz gradnje.
+
+Izvori: RGZ, indeks cena stanova za 3. kvartal 2026 (saopštenje 1.12.2026, preneli N1, B92, Glas javnosti, Alo); RGZ preko agencije Beta (Danas, 2.12.2026) za udeo kredita i rekordne cene.
+
+#stanologija #ceneStanova #nekretnineSrbija #stanBeograd #RGZ
