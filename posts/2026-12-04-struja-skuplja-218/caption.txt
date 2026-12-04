@@ -1,0 +1,27 @@
+Struja skuplja 21,8%? EPS je 30. novembra zatražio od Agencije za energetiku (AERS) da prosečna cena struje za domaćinstva poraste 21,8%. Evo koliko bi ti račun porastao i od kada.
+
+Koliko bi platio (Obračun STANOLOGIJA, gornja granica: ceo račun × 1,218):
+• 3.000 din → 3.654 din (+654)
+• 4.000 din → 4.872 din (+872)
+• 6.000 din → 7.308 din (+1.308)
+• 10.000 din → 12.180 din (+2.180)
+Najbrže: tvoj poslednji račun × 0,218 = koliko bi porastao. Mrežne naknade nisu deo zahteva, pa stvarni rast može biti manji.
+
+Zimi boli više: isti stan, 300 kWh (sve zelena zona) = +778 din; 450 kWh (350 zelena + 100 plava) = +1.286 din. kWh u zelenoj zoni bio bi 14,49 umesto 11,90 din.
+
+Zašto EPS traži: po navodima EPS-a, građani plaćaju u proseku 52,3 €/MWh, a proizvodnja košta oko 70 €/MWh; zbog malo vode u Dunavu 15–20% struje kupljeno je na tržištu po 300+ €/MWh.
+
+Kada: AERS odlučuje za 30 do 60 dana, a EPS mora da obavesti kupce 30 dana pre primene. Datum nije objavljen; procena STANOLOGIJA je najranije 2027.
+
+Nije gotova stvar: EPS je od Vlade tražio 15 mlrd din (oko 127 miliona €) iz budžetske rezerve i povlači zahtev ako ih dobije. Stručnjaci očekuju da AERS ne odobri ceo procenat. Poslednje poskupljenje: 1.10.2025, +6,6%.
+
+Šta možeš već sada: ostani do 350 kWh (zelena zona), bojler i veš mašinu prebaci na noćnu tarifu (4,15 umesto 13,45 din/kWh), bojler na 55–60 °C.
+
+📩 Pošalji ovo onome ko kod vas plaća struju: roditeljima, cimeru, ukućanima.
+Prati @stanologija · sutra: rekordi gradnje ex-YU.
+
+Napomene: obračuni su scenario ako se primeni ceo traženi procenat; računi i potrošnja su primeri. Cene po kWh sa naknadama, akcizom i PDV-om, bez fiksnih stavki.
+
+Izvori: AERS za N1 i Tanjug (preneli Srpske novine, 3.12.2026; Srpski ugao, 2.12.2026); Bloomberg Adria (2–3.12.2026); EPS cenovnik od 1.10.2025 (BlokVolt, 1.12.2026).
+
+#stanologija #struja #eps #racunzastruju #poskupljenje
