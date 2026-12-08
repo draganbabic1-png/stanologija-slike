@@ -1,0 +1,26 @@
+Koliko struje troše lampice za jelku? Ista jelka od 600 lampica može da te košta 129 dinara mesečno, ili 2.995. Razliku prave dve stvari: vrsta lampica i koliko sati gore.
+
+💡 Vrsta: 100 klasičnih sijaličica troši oko 40 W, 100 LED lampica 5–10 W. Isti lanac, 4 do 8 puta manje struje.
+
+🎄 Cela jelka (1,8 m, 600 lampica), 6 h dnevno, 30 dana, zelena zona:
+• klasične 240 W: 43,2 kWh = oko 514 din
+• LED 60 W: 10,8 kWh = oko 129 din
+• jedan LED lanac od 100 lampica: 11–21 din mesečno
+
+🌙 Ako gore dan i noć (24 h):
+• LED: oko 514 din, koliko i klasične 6 h dnevno
+• klasične: oko 2.056 din, ili oko 2.995 din ako si već preko 350 kWh i plaćaš plavu zonu
+
+⚠️ Jeftino ne znači bezbedno: u EU testu 2024. od 87 lanaca lampica 48% nije prošlo bar jedan test bezbednosti, a 9 nosi ozbiljan rizik (strujni udar, požar, opekotine). Neki „za spoljnu upotrebu” nisu bili vodootporni.
+
+✅ Pre kupovine: napolju najmanje IP44, kupuj uz atest, oštećen lanac baci.
+✅ Kad zasvetli: gasi pre spavanja i kad izlaziš (tajmer), jelka dalje od radijatora, grejalice i TV-a, ne kiti upaljenim lampicama, bez slabih produžnih kablova.
+
+📩 Pošalji ovo onome ko kod vas kiti jelku i ostavlja lampice upaljene celu noć.
+Prati @stanologija · sutra: tržište stanova.
+
+Napomene: Obračun STANOLOGIJA = W × sati × 30 dana ÷ 1000 × cena kWh. Snaga je tipična vrednost za lance od 100 i 600 lampica, tvoj lanac može da troši drugačije (piše na kutiji). 6 h dnevno je pretpostavka. Cene po kWh sa naknadama, akcizom i PDV-om: zelena 11,90, plava 17,33 din.
+
+Izvori: EnergySage, How much electricity do Christmas lights use (15.12.2025); EPS cenovnik garantovanog snabdevanja od 1.10.2025 (BlokVolt, 1.12.2026); EU CASP 2024, Lighting chains (Evropska komisija i nadzorni organi); Reichelt, IP klase; Uprava za vatrogasno-spasilačke jedinice MUP za RTS (Novosti, 14.12.2021); URSZR Slovenija (23.12.2022).
+
+#stanologija #struja #novagodina #ledrasveta #eps
