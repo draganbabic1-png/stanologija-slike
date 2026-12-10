@@ -1,0 +1,21 @@
+Povrat poreza za prvi stan u Hrvatskoj: država je odobrila 46,6 miliona €, ali od 7.802 obrađena zahteva odbijeno je 1.350, skoro svaki šesti (17,3%).
+
+Kako mera radi (podaci Ministarstva od 27.11.2026):
+• novi stan: vraća se polovina plaćenog PDV-a, prosečno 14.816 € (2.233 odobrenih)
+• polovan stan: vraća se porez na promet nekretnina, prosečno 3.507 € (3.874 odobrenih)
+• uslovi: mlađi od 45 godina, prva nekretnina, ugovor posle 1.1.2025, zahtev u roku od 24 meseca
+
+Zašto ljudi padnu:
+1) Cena. 387 zahteva (skoro 29% odbijenih) palo je jer je kvadrat bio više od 50% iznad službenog proseka za opštinu. Gospić: prosek 1.280 €/m², granica 1.920 €/m².
+2) Povrat se računa po službenom proseku, ne po ceni iz ugovora. Primer: 65 m² × 1.500 € = 97.500 €, porez 3% = 2.925 €, povrat 2.496 €. Ostaje ti 429 €.
+3) Kvadratura. Priznato 50 / 65 / 80 / 90 m² za 1–4 osobe. Smeš do 50% veći stan, ali povrat ide samo za priznate kvadrate.
+4) Ugovor pre 1.1.2025, napunjenih 45, druga nekretnina, više zahteva iz istog domaćinstva.
+5) Ako u roku od 5 godina prodaš, izdaš ili se odseliš, novac se po pravilu vraća sa kamatom.
+
+Tipičan dobitnik: 32 godine, stan od 73 m², 2.179 €/m².
+
+Pošalji ovo nekome ko kupuje prvi stan u Hrvatskoj, pre nego što potpiše ugovor.
+
+Izvori: Ministarstvo prostornoga uređenja, graditeljstva i državne imovine RH, podaci od 27.11.2026 (preko Lika Express, 27.11.2026); podaci do 20.11.2026 (Index.hr, 25.11.2026). Primer Gospić: Lika Express. Procenti i razlike: obračun STANOLOGIJA.
+
+#stanologija #prvistan #nekretnine #porez #hrvatska
