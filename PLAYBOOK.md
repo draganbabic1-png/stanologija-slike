@@ -9,6 +9,8 @@ Claude istražuje, pravi slajdove i caption, šalje Draganu na odobrenje. **Obja
 - Prednost podacima iz poslednjih 12 meseci; datum podatka uvek naveden.
 - Sopstveni obračuni označeni "Obračun STANOLOGIJA" sa formulom.
 - Jezik: srpski, latinica. Ton: stručan ali pristupačan, bez praznih fraza, malo duhovit.
+- **Numbeo** (dogovoreno sa Draganom 13.12.2026): dozvoljen izvor za POREĐENJE GRADOVA (rang, indeksi kirija, troškova života, kupovne moći, režija, odnosa cene i plate, prinosa), uvek označen kao "procena korisnika Numbeo, <period>" (crowdsourced). Pre upotrebe proveri "Last update" i broj unosa na stranici grada: ne koristi podatke starije od 12 meseci (npr. property stranica Beograd je bila iz juna 2023). Indeksi su relativni (New York = 100); apsolutne iznose u €/din, gde god može, potvrdi zvaničnim izvorom (RZS/RGZ/DZS/Monstat/BHAS) ili oglasima i navedi oba.
+- **Najava iz CTA je obećanje:** ako je prethodna objava najavila "sutra: X" (vidi LOG.md), sledeća objava je X, osim ako nema pouzdanih podataka; tada Draganu napiši zašto je tema pomerena.
 
 ## Stubovi i rotacija tema (ne ponavljaj stub dva dana zaredom)
 1. Tržište (cene, kirije, trendovi, gradski okršaji Beograd/Zagreb/Ljubljana/Sarajevo/Podgorica/Skoplje, plata vs stan)
