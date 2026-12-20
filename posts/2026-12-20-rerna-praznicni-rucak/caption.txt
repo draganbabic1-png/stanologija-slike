@@ -1,0 +1,26 @@
+Koliko struje troši rerna za praznični ručak? Pečeno pile od sat vremena košta oko 16 dinara struje, ćurka od 4 sata oko 95. Ali ista ćurka može da košta i 139 dinara, i to ne zbog rerne.
+
+🔌 Rerna je najjači uređaj u kuhinji: obično 2–5 kW (frižider 0,3–0,8 kW), grejači često preko 3 kW. Ali termostat gasi i pali grejače, pa ne vuče punu snagu ceo sat.
+
+🍗 Jedno pečenje, zelena zona (11,90 din/kWh):
+• prosečno korišćenje rerne u EU 0,76 kWh = oko 9 din
+• pečeno pile ~1 h, 1,35 kWh (izmereno, Teka) = oko 16 din
+• ćurka 4 h na 2 kW = 8 kWh (procena TXU) = oko 95 din
+• teorijska gornja granica 3 kW × 4 h bez pauze = 12 kWh = oko 143 din
+
+💸 Skupo je kad pečeš. Ista ćurka od 8 kWh: zelena zona 95 din, ako EPS dobije traženih +21,8% oko 116 din (AERS nije odlučio), plava zona (preko 350 kWh mesečno) 139 din. U plavoj zoni kWh je skuplji 46%.
+
+🌀 Ventilator: na energetskoj nalepnici rerna klase A troši 0,86 kWh po ciklusu standardno, a 0,78 sa ventilatorom (−9%); na primeru druge nalepnice 0,87 → 0,69 (−21%). Sa ventilatorom isto jelo ide na oko 20 °C nižoj temperaturi.
+
+🚪 „Samo da proverim”: svako otvaranje vrata spušta temperaturu 15–20 °C i pusti do 20% toplote.
+
+✅ Grej praznu rernu samo kad recept traži. Isključi 10 minuta pre kraja dužeg pečenja. Peci više jela odjednom. Pirolizu (450–500 °C, do 2 sata) ne pokreći pred ručak.
+
+📩 Pošalji ovo onome ko kod vas peče za praznike i otvara rernu svakih 10 minuta.
+Prati @stanologija · sutra: koliko košta uknjižba stana.
+
+Napomene: Obračun STANOLOGIJA = kWh × cena kWh sa naknadama, akcizom i PDV-om (zelena 11,90, plava 17,33, scenario +21,8% = 14,49 din). Ćurka je procena, pile izmereno u jednoj rerni; procenti za ventilator su sa dve konkretne nalepnice.
+
+Izvori: Svet24 (1.4.2026); Kurir Biznis (1.8.2026); Teka (2025); Evropska komisija, Energy Efficient Products: Domestic ovens; TXU Energy preko Utility Dive (2015); informacioni list rerne UPV659BV1 (Nitom.rs); Siemens/BSH Srbija; ČEZ (2022); uputstvo Gorenje; EPS cenovnik (BlokVolt, 1.12.2026); srpske.rs (8.12.2026).
+
+#stanologija #struja #rerna #eps #ustedaenergije
