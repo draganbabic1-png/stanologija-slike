@@ -1,0 +1,32 @@
+Koliko mesta traži krevet u spavaćoj sobi? Krevet 160 × 200 traži sobu široku najmanje 2,80 m, a pravilnik za sobu za dvoje propisuje samo 2,40 m. 🛏️
+
+Zašto: oko kreveta treba prolaz od 60 cm sa svake strane i 50–55 cm kod nogu. Dušek je samo pola priče.
+
+📏 Najmanja širina sobe (dušek + 2 × 60 cm):
+• 90 → 2,10 m
+• 120 → 2,40 m
+• 140 → 2,60 m
+• 160 → 2,80 m
+• 180 → 3,00 m
+Udobno (2 × 75 cm): još 30 cm više.
+
+🚪 Od ivice kreveta do:
+• kliznog ormara 70 cm
+• komode 90–100 cm
+• ormara sa krilima 100–120 cm
+• kreveta sa sandukom: 140 cm od nogu
+
+📐 Pravilnik (Srbija): soba za jednog 7 m² i 2,10 m širine, za dvoje 11 m² i 2,40 m; u dvosobnom i većem stanu bar jedna soba za dvoje široka 2,80 m. U sobi od 2,40 m krevetu 160 ostaje po 40 cm sa strane.
+
+🧮 Obračun STANOLOGIJA: krevet 160 zauzima 3,2 m², a sa prolazima 7,14 m² poda: (160 + 120) × (200 + 55) cm.
+
+Pravilo za tvoju sobu: najširi dušek = širina sobe − 120 cm. Soba 2,80 × 3,60 m → dušek do 160, kod nogu ostaje 105 cm: staje komoda, ormar sa krilima ne.
+
+Tapaciran okvir dodaje 5–20 cm na meru dušeka, zato pitaj spoljne mere kreveta.
+
+📤 Pošalji ovo onome ko kupuje krevet ili se useljava u novi stan, pre nego što naruči.
+Prati @stanologija, sutra: koliko je poskupeo kvadrat u 2026.
+
+Izvori: Pravilnik o uslovima i normativima za projektovanje stambenih zgrada i stanova, čl. 17 i 19 („Sl. glasnik RS“ 58/2012, 74/2015, 82/2015); uMebluje, vodič o razmaku oko kreveta (2026); Houzz UK, 10 Key Dimensions for the Bedroom (apr. 2017); IKEA NL, vodič za spavaću sobu; Homes & Gardens (mar. 2025). Razmaci su preporuke, ne propis.
+
+#stanologija #spavacasoba #enterijer #uredjenjestana #nekretnine
