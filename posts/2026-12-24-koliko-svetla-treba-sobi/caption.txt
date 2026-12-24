@@ -1,0 +1,30 @@
+Koliko svetla treba svakoj sobi i koliko lumena da kupiš? Kuhinjskom pultu treba okvirno 500 luksa, a dnevnoj sobi 100. Vati na sijalici ti tu ne pomažu. 💡
+
+Luks (lx) = lumen po m². Lumen je koliko svetla daje sijalica, vat koliko struje troši.
+
+📏 Opšte svetlo, okvirno:
+• spavaća 50–100 lx
+• dnevna, kupatilo, hodnik 100 lx
+• trpezarijski sto 150 lx
+• kuhinja, dečja soba 200 lx
+
+🎯 Za zadatak:
+• TV 50 lx • čitanje 150–300 lx
+• ogledalo 300 lx
+• radni sto i kuhinjski pult 500 lx
+
+🧮 Formula: lumeni = luksi × m²
+Kuhinja 10 m²: 200 × 10 = 2.000 lm za plafon + pult 3 × 0,6 m: 500 × 1,8 = 900 lm. Ukupno 2.900 lm (obračun STANOLOGIJA).
+Dnevna 20 m² = 2.000 lm, spavaća 12 m² = 1.200 lm, kupatilo 5 m² = 500 lm. To je donja granica: deo svetla upiju zidovi i nameštaj.
+
+🛒 Vati u lumene (LED najmanje, EU uredba):
+25 W = 249 lm • 40 W = 470 • 60 W = 806 • 75 W = 1.055 • 100 W = 1.521 lm
+
+Za stanove nema obaveznog standarda i izvori se razlikuju: češki tekst traži da nijedna soba za boravak ne bude ispod 200 lx, a LEDVANCE navodi i 2–5× više vrednosti. Zato: plafon za opšte, lampa za zadatak, dimer za razliku.
+
+📤 Pošalji ovo onome ko oprema novi stan ili se žali da mu je kuhinja mračna.
+Prati @stanologija, sutra: koliko vode troši tuš, a koliko kada.
+
+Izvori: Ledkia, Recommended lighting levels in dwellings (izmenjeno jul 2025, okvirne vrednosti); České stavby, Lux, lumen a osvětlení (ažurirano nov. 2024); Calex (okt. 2025); Uredba (EZ) 244/2009, Prilog II, tabela 6; LEDVANCE. Preporuke, ne propis.
+
+#stanologija #rasveta #enterijer #uredjenjestana #nekretnine
