@@ -1,0 +1,25 @@
+Tuš ili kada, šta troši više vode i struje? Puna kada je oko 80 litara, a jak tuš pušta oko 15 litara u minuti: posle 5 i po minuta tuš je potrošio više od kade.
+
+Zašto baš sad: voda u Beogradu od 1. januara 2027. poskupljuje 11,5%. Kubik vode oko 107 din, odvođenje oko 43 din, pogonska spremnost 210 → 234 din mesečno.
+
+Šta smo izračunali (tuširanje od 7,5 min, prosek u Velikoj Britaniji):
+🚿 električni tuš 6 l/min = 45 l
+🚿 štedljiva ruža 9 l/min = 68 l
+🚿 jak tuš 15 l/min = 113 l
+🛁 puna kada = 80 l
+
+Granica, posle koliko minuta tuš = kada: 13,3 min (6 l/min), 8,9 min (9 l/min), 5,3 min (15 l/min), 3,2 min (25 l/min).
+
+Jedno kupanje u Beogradu 2027. (voda + struja za bojler, zelena zona): kada 43 din, kratak štedljiv tuš 36 din, jak tuš 7,5 min 60 din, jak tuš 10 min 81 din. Grejanje vode je veći deo računa od same vode.
+
+Mesečno: jak umesto štedljivog tuša je oko 730 din više po osobi, oko 2.900 din za četvoročlanu porodicu (procena).
+
+Test od 10 sekundi: pusti tuš u posudu 10 sekundi, litre pomnoži sa 6. To je tvoj protok u minuti.
+
+📩 Pošalji ovo ukućaninu koji se tušira po 20 minuta.
+Prati @stanologija, sutra: koliko široka moraju da budu vrata i hodnik.
+
+Izvori: CCW, Velika Britanija (2025): kada 80 l, tuš ~15 i 6 l/min; Isle of Man Government: kada do 88 l; Groundwork (2023): prosečno tuširanje 7,5 min; Energy Saving Trust (2024); Kurir Biznis (29.11.2026): ruže 9 do 25 l/min, test 10 s × 6; Novosti (11.12.2026), Kurir (2.12.2026): cene vode BVK 2027; EPS zelena zona 11,90 din/kWh sa PDV i akcizom (BlokVolt, 1.12.2026).
+Obračun STANOLOGIJA: litri × 0,150 din + litri × 28 °C × 1,163 Wh × 11,90 din/kWh; voda 10 → 38 °C, bez gubitaka bojlera. Procene, ne račun.
+
+#stanologija #kupatilo #ustedavode #racunzavodu #beograd
