@@ -1,0 +1,27 @@
+Koliko struje troši veš mašina? Jedno pranje može da košta 8 ili 33 dinara, a najjeftiniji je program koji traje najduže.
+
+🔌 Jedno pranje, 9 kg, zelena zona EPS (11,90 din/kWh):
+• Pamuk 90 °C: 2,75 kWh ≈ 33 din
+• Pamuk 60 °C: 2,00 kWh ≈ 24 din
+• Pamuk 40 °C: 1,10 kWh ≈ 13 din
+• Pamuk 20 °C: 0,75 kWh ≈ 9 din
+• Eko 40-60: 0,69 kWh ≈ 8 din (traje 3:48 h)
+
+Zašto? Najveći deo struje ide na zagrevanje vode, ne na motor. Eko 40-60 je program po kom se meri energetska nalepnica: pere normalno zaprljan pamuk za 40 i za 60 °C zajedno, manje greje, a duže pere.
+
+🧺 Pola bubnja: Eko 40-60 sa 4,5 kg troši 0,49 kWh. Isti veš od 9 kg u dva navrata = 0,98 kWh umesto 0,69, odnosno 42% više.
+
+🌡️ Which? test (dec. 2026): prelazak sa 40 na 30 °C smanjuje trošak energije za 38%, na 20 °C za 62%.
+
+Obračun STANOLOGIJA, 15 pranja mesečno (EU prosek 174 godišnje):
+• 60 °C ≈ 357 din • 40 °C ≈ 196 din • Eko 40-60 ≈ 123 din • Eko noću po nižoj tarifi (4,15 din, dvotarifno brojilo) ≈ 43 din
+60 °C umesto Eko: oko 234 din više mesečno, oko 2.800 din godišnje. Ako AERS usvoji zahtev EPS-a od +21,8%, Eko pranje bi bilo ~10 umesto ~8 din.
+
+Napomena: vrednosti su iz tabele potrošnje jedne mašine od 9 kg (Beko CM 9102 BMG); proizvođač navodi da su vrednosti za programe osim Eko 40-60 okvirne. Tvoja mašina može da odstupa, pogledaj tabelu u svom uputstvu.
+
+📩 Pošalji ovo ukućanu koji sve pere na 60 °C.
+Prati @stanologija – sutra: koliko visok mora da bude plafon.
+
+Izvori: Beko, uputstvo CM 9102 BMG (tabela programa i potrošnje); Evropska komisija, Energy Efficient Products – Washing machines (Uredba EU 2019/2014); Which?, 7.12.2026 i 25.11.2026; Samsung Srbija, vodič za energetski efikasne mašine; EPS cene sa naknadama, akcizom i PDV (BlokVolt, 1.12.2026).
+
+#stanologija #vesmasina #struja #ustedastruje #racuni
