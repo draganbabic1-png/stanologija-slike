@@ -1,0 +1,24 @@
+Ko plaća porez na polovan stan: kupac ili prodavac? Isti stan od 100.000 € nosi od 2.000 do 5.000 € poreza na promet, zavisno od toga gde kupuješ, a po zakonu kupac nije svuda taj koji plaća.
+
+📊 Obračun STANOLOGIJA, stan od 100.000 € (100.000 × stopa):
+• Slovenija 2% = 2.000 €
+• Srbija 2,5% = 2.500 €
+• Hrvatska 3% = 3.000 €
+• Crna Gora 3% = 3.000 € (promet do 150.000 €; 5% do 500.000 €, 6% preko)
+• Kumanovo, S. Makedonija 4% = 4.000 €
+• Kanton Sarajevo i Tuzlanski kanton 5% = 5.000 €
+
+⚖️ Ko je obveznik po zakonu: u Srbiji, Sloveniji, Tuzlanskom kantonu i Kumanovu prodavac; u Hrvatskoj i Kantonu Sarajevo kupac. Kupac plaća i tamo gde je to upisano u ugovor, a u Srbiji je to uobičajena praksa. Tada rešenje i dalje glasi na prodavca, a kupac odgovara solidarno. Rok za plaćanje: 15 dana od rešenja.
+
+🏠 Srbija, prvi stan: oslobođeno 40 m² za kupca + 15 m² po članu domaćinstva, porez se plaća samo na višak. Obračun STANOLOGIJA za stan od 60 m² i 100.000 €: samac (60 − 40) / 60 × 100.000 × 2,5% = 833 €, par (60 − 55) / 60 × 100.000 × 2,5% = 208 €, umesto 2.500 €.
+
+🔓 Hrvatska: na stan kupljen uz PDV (novogradnja) ne plaća se porez na promet. Tuzlanski kanton: mladi par do 35 godina, prvi stan do 70 m², bez poreza. Kanton Sarajevo: do 38 godina, prvi stan, 30 m² + 15 m² po članu (zakon iz 2018; vlada je 2025. predložila izmene).
+
+✅ Pre potpisa: upiši u ugovor ko plaća porez, pripremi papire za oslobođenje pre notara i koristi porez kao argument u pregovorima (mišljenje STANOLOGIJA, nije pravni savet).
+
+📩 Pošalji ovo nekome ko upravo pregovara o polovnom stanu.
+Prati @stanologija – sutra: koliko struje troši frižider.
+
+Izvori: Porezna uprava RH; FURS (7.10.2026 i 14.4.2025); Biznis Kurir 6.7.2026 i 21.7.2026 (Zakon o porezima na imovinu RS); Zakon KS, Sl. novine KS 28/2018; Zakon TK (prečišćen 5/2021, 5/2025); paragraf.ba 1.10.2025; KPMG Crna Gora, mart 2023 (Sl. list CG 28/23, od 1.1.2024); Odluka opštine Kumanovo 2021.
+
+#stanologija #nekretnine #kupovinastana #porez #stan
