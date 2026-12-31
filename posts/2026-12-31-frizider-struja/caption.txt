@@ -1,0 +1,27 @@
+Koliko struje troši frižider i koliko te to košta? Radi 8.760 sati godišnje, a nov kombinovani frižider klase A troši oko 3,55 dinara dnevno. Prosečan frižider iz 1990. trošio je 4,4 puta više.
+
+📊 Obračun STANOLOGIJA, kombinovani frižider, zelena zona EPS 11,90 din/kWh (kWh × cena):
+• Klasa A: 109 kWh = ~1.297 din godišnje (108 mesečno)
+• Klasa C: 157 kWh = ~1.868 din
+• Klasa E: 229 kWh = ~2.725 din
+• Klasa F: 253 kWh = ~3.011 din (251 mesečno)
+• Prosek EU 1990: 477 kWh = ~5.676 din (473 mesečno)
+
+⏳ Frižider traje oko 15 godina. Po današnjoj ceni, A umesto F štedi ~25.704 din, a A umesto proseka iz 1990. ~65.688 din (obračun STANOLOGIJA).
+
+🌡️ Gde curi struja (Energuide, maj 2026):
+• svaki stepen hladnije od preporučenog: do +5%
+• 2 mm inja u zamrzivaču: ~+10%
+• svaki stepen toplije u prostoriji: +3%
+• usisavanje rešetke pozadi jednom godišnje: −5 do 10%
+• razmak od zida 5–10 cm
+Podesi frižider na +4 do +5 °C, zamrzivač na −18 °C. Primer: frižider klase E na +2 °C i sa 2 mm inja može da potroši do oko 545 din više godišnje (gruba procena STANOLOGIJA).
+
+🎆 Za novogodišnju noć: pun zamrzivač je dobar (prazan troši više), vruća jela prvo ohladi, a frižider ne drži na hladnoj terasi: klasa SN radi na 10–32 °C, N na 16–32 °C.
+
+📩 Pošalji ovo roditeljima koji i dalje drže frižider od pre 20 godina.
+Prati @stanologija – sutra: koliko mesta traži dnevna soba.
+
+Izvori: Evropska komisija, Energy Efficient Products: Fridges and freezers (nalepnica A–G od 1.3.2021; prosek 477 kWh 1990, 181 kWh 2020); Coolblue (potrošnja po klasi, dec. 2024; trajanje ~15 god, maj 2025); Energuide.be (15.5.2026); IKEA (preporučene temperature); EPS cena preko BlokVolt (1.12.2026). Obračuni po današnjoj ceni struje.
+
+#stanologija #struja #frizider #ustedastruje #stan
