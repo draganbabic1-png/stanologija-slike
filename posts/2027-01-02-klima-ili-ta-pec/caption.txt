@@ -1,0 +1,27 @@
+Klima ili TA peć, šta je jeftinije za grejanje? Noćna struja je skoro 3× jeftinija, ali TA peć od 1 kWh struje napravi 1 kWh toplote, a klima 3 do 5.
+
+🔥 Cena 1 kWh toplote sa PDV (EPS, cenovnik od 1.10.2025):
+• Zelena zona: TA na noćnoj tarifi 4,15 din / klima SCOP 4 2,98 din
+• Plava: 5,70 / 4,33 din
+• Crvena (iznad 1.200 kWh): 10,35 / 8,40 din
+
+⚖️ Granica: dnevni kWh je 2,87 puta skuplji od noćnog (11,90 ÷ 4,15). Dok klima od 1 kWh daje više od 2,87 kWh toplote, jeftinija je. Klasa A+ za grejanje = SCOP najmanje 4. Po mrazu efikasnost pada: inverter od 12.000 BTU troši oko 1,1–1,2 kWh na sat na −5 do 0 °C, oko 1,3 kWh na −10 do −5 °C (serviseri, Kurir).
+
+🚨 Zamka su zone. Stan od 60 m² traži oko 9.000 kWh toplote po sezoni (B92), oko 1.500 kWh mesečno. Sa TA peći to je 1.500 kWh struje + 300 ostalo = 1.800 kWh, iznad crvene granice od 1.200 kWh. Sa klimom SCOP 4: 375 + 300 = 675 kWh.
+
+Obračun STANOLOGIJA, mesečni račun samo za kWh:
+• TA peć, sve noću: ~17.816 din
+• Klima COP 2 (jak mraz): ~16.296 din
+• Klima COP 3: ~11.964 din
+• Klima SCOP 4: ~9.797 din
+
+Kad TA ima smisla: dogrevanje jedne sobe, samo noću. TA 3 kW × 2 h × 30 dana = 180 kWh: 747 din noću vs 2.421 din danju (zelena zona).
+
+Napomena: ostala potrošnja od 300 kWh je pretpostavka; TA na dvotarifnom, klima na jednotarifnom brojilu; bez obračunske snage. Cene za plavu NT i crvenu zonu izračunate sa istim naknadama, akcizom i PDV-om. Zahtev EPS za poskupljenje još bez objavljene odluke AERS; metodologija za cenu produžena do kraja 2028.
+
+📩 Pošalji ovo nekome ko greje ceo stan TA pećima.
+Prati @stanologija – sutra: šta mora da piše u ugovoru o zakupu stana.
+
+Izvori: EPS cenovnik od 1.10.2025 (N1, 19.8.2026); cene sa nametima (BlokVolt, 1.12.2026); Delegirana uredba (EU) 626/2011; Bosch Srbija, Grejanje klimom; Kurir 11.11.2025, 10.1.2026, 24.10.2026; Novosti 15.2.2026; AERS odluka 24.12.2026 (Kurir 29.12.2026, B92 28.12.2026).
+
+#stanologija #grejanje #tapec #klima #struja
